@@ -1,0 +1,31 @@
+{
+    "database": {
+        "host": "localhost",
+        "database": "library_management",
+        "user": "postgres",
+        "password": "root",
+        "port": "5432"
+    },
+    "library_settings": {
+        "library_name": "Community Library Management System",
+        "max_borrow_days": {
+            "regular": 14,
+            "premium": 21,
+            "student": 14
+        },
+        "fine_rates": {
+            "regular": 0.5,
+            "premium": 0.25,
+            "student": 0.25
+        },
+        "max_renewals": 2,
+        "grace_period_days": 2
+    },
+    "application": {
+        "version": "1.0.0",
+        "debug_mode": false,
+        "log_level": "INFO",
+        "auto_backup": true,
+        "backup_frequency_days": 7
+    }
+}
